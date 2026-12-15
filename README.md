@@ -98,3 +98,26 @@ This repository contains a curated list of papers from our survey, _Deep Learnin
 - [2019] **Efficient multi-kernel DCNN with pixel dropout for stroke MRI segmentation** [[Paper]](https://www.sciencedirect.com/science/article/pii/S0925231219303893)
 - [2019] **Ischemic Stroke Lesion Prediction in CT Perfusion Scans Using Multiple Parallel U-Nets Following by a Pixel-Level Classifier** [[Paper]](https://doi.org/10.1109/BIBE.2019.00179)
 - [2019] **Weakly Supervised Brain Lesion Segmentation via Attentional Representation Learning** [[Paper]](https://doi.org/10.1007/978-3-030-32248-9_24)
+
+
+
+
+## Publication Distribution by Year and Venue
+
+The following table provides the numerical counts underlying
+Figure 1 of our review, covering 69 included studies published
+between 2019 and early 2026.
+
+| Year | IEEE journals | IEEE conference proceedings | Elsevier journals | Springer/MICCAI proceedings | Springer journals (non-MICCAI) | Frontiers journals | Nature Portfolio journals | MDPI journals | Wiley journals | Total |
+|------|--------------:|----------------------------:|------------------:|----------------------------:|-------------------------------:|-------------------:|--------------------------:|--------------:|---------------:|------:|
+| 2019 | 1 | 1 | 1 | 8 | 0 | 0 | 0 | 0 | 0 | 11 |
+| 2020 | 1 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
+| 2021 | 2 | 0 | 1 | 5 | 0 | 0 | 0 | 0 | 1 | 9 |
+| 2022 | 0 | 0 | 4 | 3 | 1 | 1 | 0 | 0 | 0 | 9 |
+| 2023 | 2 | 2 | 4 | 1 | 0 | 2 | 0 | 0 | 0 | 11 |
+| 2024 | 3 | 0 | 4 | 1 | 0 | 0 | 0 | 1 | 0 | 9 |
+| 2025 | 1 | 2 | 4 | 3 | 1 | 0 | 1 | 0 | 0 | 12 |
+| 2026 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| **Total** | **11** | **5** | **24** | **21** | **2** | **3** | **1** | **1** | **1** | **69** |
+
+**Note:** The counts for 2026 cover only early 2026.
